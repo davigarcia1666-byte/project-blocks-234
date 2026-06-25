@@ -1,0 +1,252 @@
+[gd_scene load_steps=9 format=3 uid="uid://bj206ll1cusog"]
+
+[ext_resource type="PackedScene" uid="uid://dnpjd1bbk42dn" path="res://scenes/enviroment.tscn" id="1_7bsku"]
+[ext_resource type="PackedScene" uid="uid://ctah077jutlc" path="res://scenes/player.tscn" id="2_ektvh"]
+[ext_resource type="PackedScene" uid="uid://cvkcva7i4ijdc" path="res://scenes/ball.tscn" id="3_xbybg"]
+[ext_resource type="PackedScene" uid="uid://b06eltu6stcp0" path="res://scenes/block.tscn" id="4_421fd"]
+[ext_resource type="Texture2D" uid="uid://dq7aryd6i3axl" path="res://sprites/Sprites 080420226-20260408/RedBlock.png" id="5_1yq0c"]
+[ext_resource type="Texture2D" uid="uid://bktsfkrit5w3t" path="res://sprites/Sprites 080420226-20260408/GreenBlock.png" id="6_waw4a"]
+[ext_resource type="Texture2D" uid="uid://f34a54itlfkx" path="res://sprites/Sprites 080420226-20260408/BlueBlock.png" id="7_74vb3"]
+[ext_resource type="Texture2D" uid="uid://do1gmkwx0uihj" path="res://sprites/Sprites 080420226-20260408/YellowBlock.png" id="8_cwl21"]
+
+[node name="fase1" type="Node2D"]
+
+[node name="enviroment" parent="." instance=ExtResource("1_7bsku")]
+metadata/_edit_lock_ = true
+
+[node name="ball" parent="." instance=ExtResource("3_xbybg")]
+position = Vector2(367, 406)
+
+[node name="player" parent="." instance=ExtResource("2_ektvh")]
+
+[node name="redblock" type="Node2D" parent="."]
+
+[node name="block" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(0, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block2" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(80, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block2"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block3" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(160, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block3"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block4" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(240, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block4"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block5" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(320, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block5"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block6" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(400, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block6"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block7" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(480, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block7"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="block8" parent="redblock" instance=ExtResource("4_421fd")]
+position = Vector2(560, 120)
+
+[node name="Sprite2D" type="Sprite2D" parent="redblock/block8"]
+texture = ExtResource("5_1yq0c")
+centered = false
+
+[node name="Greenblock" type="Node2D" parent="."]
+
+[node name="block9" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(0, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block9"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block10" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(80, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block10"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block11" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(160, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block11"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block12" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(240, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block12"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block13" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(320, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block13"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block14" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(400, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block14"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block15" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(480, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block15"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="block16" parent="Greenblock" instance=ExtResource("4_421fd")]
+position = Vector2(560, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="Greenblock/block16"]
+texture = ExtResource("6_waw4a")
+centered = false
+
+[node name="blueblocks" type="Node2D" parent="."]
+position = Vector2(80, 72)
+
+[node name="block" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(-80, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block2" parent="blueblocks" instance=ExtResource("4_421fd")]
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block2"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block3" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(80, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block3"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block4" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(160, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block4"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block5" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(240, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block5"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block6" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(320, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block6"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block7" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(400, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block7"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="block8" parent="blueblocks" instance=ExtResource("4_421fd")]
+position = Vector2(480, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="blueblocks/block8"]
+texture = ExtResource("7_74vb3")
+centered = false
+
+[node name="yellowblock" type="Node2D" parent="."]
+
+[node name="block" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(0, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block2" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(80, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block2"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block3" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(160, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block3"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block4" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(240, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block4"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block5" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(320, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block5"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block6" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(400, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block6"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block7" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(480, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block7"]
+texture = ExtResource("8_cwl21")
+centered = false
+
+[node name="block8" parent="yellowblock" instance=ExtResource("4_421fd")]
+position = Vector2(560, 48)
+
+[node name="Sprite2D" type="Sprite2D" parent="yellowblock/block8"]
+texture = ExtResource("8_cwl21")
+centered = false

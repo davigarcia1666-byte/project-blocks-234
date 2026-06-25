@@ -1,0 +1,50 @@
+[gd_scene load_steps=6 format=3 uid="uid://dnpjd1bbk42dn"]
+
+[ext_resource type="Texture2D" uid="uid://crygrr2u3od1b" path="res://sprites/Sprites 080420226-20260408/Background.png" id="1_px3mo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v6qyp"]
+size = Vector2(748, 51)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yyg2f"]
+size = Vector2(74, 487)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_srp7n"]
+size = Vector2(67, 476)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tpsec"]
+size = Vector2(639.5, 40.5)
+
+[node name="enviroment" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("1_px3mo")
+centered = false
+
+[node name="top wall" type="StaticBody2D" parent="."]
+position = Vector2(-2, 476)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="top wall"]
+position = Vector2(311, -501)
+shape = SubResource("RectangleShape2D_v6qyp")
+debug_color = Color(0, 0.655019, 0.384801, 1)
+
+[node name="left wall" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="left wall"]
+position = Vector2(-38, 237.5)
+shape = SubResource("RectangleShape2D_yyg2f")
+debug_color = Color(0.888229, 0.000259714, 0.795025, 1)
+
+[node name="right wall" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="right wall"]
+position = Vector2(674.5, 239)
+shape = SubResource("RectangleShape2D_srp7n")
+debug_color = Color(0.815686, 0.407843, 0, 1)
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(321.25, 500.75)
+shape = SubResource("RectangleShape2D_tpsec")
+debug_color = Color(0.897968, 0, 0.300213, 1)
